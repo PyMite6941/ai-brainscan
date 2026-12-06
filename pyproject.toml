@@ -9,7 +9,7 @@ description = "An open instrument for watching what happens inside a language mo
 readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
-authors = [{ name = "Matt Gresham" }]
+authors = [{ name = "PyMite6941" }]
 keywords = ["interpretability", "llm", "jailbreak", "activations", "logit-lens", "safety"]
 classifiers = [
   "Programming Language :: Python :: 3",

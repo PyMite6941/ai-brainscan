@@ -3,7 +3,7 @@
 	"version": "0.2.0",
 	"description": "Watch a language model think, layer by layer. npm launcher for the ai-brainscan Python toolkit.",
 	"license": "Apache-2.0",
-	"author": "PyMite6941 <greshamd27@gmail.com>",
+	"author": "PyMite6941 <pymite6941@gmail.com>",
 	"bin": {
 		"brainscan": "bin/brainscan.js"
 	},
